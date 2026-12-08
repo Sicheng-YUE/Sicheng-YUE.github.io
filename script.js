@@ -226,7 +226,8 @@
     // To refresh, re-run the query in the project README and update this object.
     var DATA = {
       "2026-01-04": 1,
-      "2026-12-07": 4
+      "2026-12-07": 4,
+      "2026-12-08": 2
     };
     function countFor(d) {
       return DATA[ymd(d)] || 0;
