@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="DNA helix avatar">
+  <defs>
+    <linearGradient id="g" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#0d4537"/><stop offset="1" stop-color="#23907a"/></linearGradient>
+  </defs>
+  <rect width="120" height="120" fill="url(#g)"/>
+  <g transform="rotate(-35 60 60)">
+    <g stroke-linecap="round" stroke-width="3">
+      <path d="M44 22h32M41 41h38M44 60h32M41 79h38M44 98h32" stroke="#ffd3a8" stroke-opacity=".7"/>
+    </g>
+    <path d="M40 12c0 20 40 18 40 38S40 70 40 90s40 18 40 38" fill="none" stroke="#b6f7dc" stroke-width="4" stroke-linecap="round"/>
+    <path d="M80 12c0 20-40 18-40 38s40 20 40 40-40 18-40 38" fill="none" stroke="#5ccfa2" stroke-width="4" stroke-linecap="round"/>
+  </g>
+</svg>

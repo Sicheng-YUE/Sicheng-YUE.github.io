@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="Trustworthy medical AI emblem">
+  <defs>
+    <radialGradient id="g" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#1c8a6b"/><stop offset="1" stop-color="#0a3328"/></radialGradient>
+  </defs>
+  <rect width="120" height="120" fill="url(#g)"/>
+  <g fill="none" stroke="#b6f7dc" stroke-opacity=".12"><circle cx="60" cy="60" r="40"/><circle cx="60" cy="60" r="52"/></g>
+  <path d="M60 24 85 34v18.7c0 15-10.3 27.7-25 31.3-14.7-3.6-25-16.3-25-31.3V34z" fill="#5ccfa2" fill-opacity=".14" stroke="#b6f7dc" stroke-width="3.2" stroke-linejoin="round"/>
+  <path d="M42 56h8l4-8 7 16 4-7.5h13" fill="none" stroke="#ffd3a8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

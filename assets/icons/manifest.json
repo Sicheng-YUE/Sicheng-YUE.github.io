@@ -1,0 +1,568 @@
+{
+  "categories": {
+    "biomed": {
+      "en": "Biomedical & health",
+      "zh": "生物医学与健康"
+    },
+    "trust": {
+      "en": "Trustworthy AI",
+      "zh": "可信 AI"
+    },
+    "academic": {
+      "en": "Academic",
+      "zh": "学术"
+    },
+    "ui": {
+      "en": "Interface",
+      "zh": "界面"
+    }
+  },
+  "icons": [
+    {
+      "name": "brain",
+      "category": "biomed",
+      "en": "Brain",
+      "zh": "大脑",
+      "tags": "neuro neuroscience eeg"
+    },
+    {
+      "name": "brain-circuit",
+      "category": "biomed",
+      "en": "AI brain",
+      "zh": "AI 大脑",
+      "tags": "medical ai neural model"
+    },
+    {
+      "name": "cell",
+      "category": "biomed",
+      "en": "Cell",
+      "zh": "细胞",
+      "tags": "biology cytology"
+    },
+    {
+      "name": "clinician",
+      "category": "biomed",
+      "en": "Clinician",
+      "zh": "临床医生",
+      "tags": "doctor expert human-in-the-loop"
+    },
+    {
+      "name": "dna",
+      "category": "biomed",
+      "en": "DNA helix",
+      "zh": "DNA 双螺旋",
+      "tags": "genomics bioinformatics"
+    },
+    {
+      "name": "drop",
+      "category": "biomed",
+      "en": "Blood drop",
+      "zh": "血滴",
+      "tags": "blood lab test"
+    },
+    {
+      "name": "ecg",
+      "category": "biomed",
+      "en": "ECG monitor",
+      "zh": "心电监护",
+      "tags": "biosignal waveform monitor"
+    },
+    {
+      "name": "flask",
+      "category": "biomed",
+      "en": "Flask",
+      "zh": "烧瓶",
+      "tags": "lab experiment wet-lab"
+    },
+    {
+      "name": "heart-pulse",
+      "category": "biomed",
+      "en": "Heart pulse",
+      "zh": "心脏脉搏",
+      "tags": "cardiology ecg vital"
+    },
+    {
+      "name": "hospital",
+      "category": "biomed",
+      "en": "Hospital",
+      "zh": "医院",
+      "tags": "clinical site healthcare"
+    },
+    {
+      "name": "lungs",
+      "category": "biomed",
+      "en": "Lungs",
+      "zh": "肺",
+      "tags": "respiratory pulmonary ct"
+    },
+    {
+      "name": "med-cross",
+      "category": "biomed",
+      "en": "Medical cross",
+      "zh": "医疗十字",
+      "tags": "health care plus"
+    },
+    {
+      "name": "microscope",
+      "category": "biomed",
+      "en": "Microscope",
+      "zh": "显微镜",
+      "tags": "pathology lab histology"
+    },
+    {
+      "name": "molecule",
+      "category": "biomed",
+      "en": "Molecule",
+      "zh": "分子",
+      "tags": "chemistry drug discovery"
+    },
+    {
+      "name": "patient-record",
+      "category": "biomed",
+      "en": "Patient record",
+      "zh": "电子病历",
+      "tags": "ehr clinical data"
+    },
+    {
+      "name": "pill",
+      "category": "biomed",
+      "en": "Capsule",
+      "zh": "胶囊药物",
+      "tags": "drug pharmacology"
+    },
+    {
+      "name": "scan",
+      "category": "biomed",
+      "en": "Image scan",
+      "zh": "影像扫描",
+      "tags": "medical imaging segmentation detection"
+    },
+    {
+      "name": "scanner",
+      "category": "biomed",
+      "en": "CT / MRI scanner",
+      "zh": "CT / MRI 扫描仪",
+      "tags": "radiology imaging device"
+    },
+    {
+      "name": "stethoscope",
+      "category": "biomed",
+      "en": "Stethoscope",
+      "zh": "听诊器",
+      "tags": "clinic doctor diagnosis"
+    },
+    {
+      "name": "syringe",
+      "category": "biomed",
+      "en": "Syringe",
+      "zh": "注射器",
+      "tags": "vaccine injection"
+    },
+    {
+      "name": "virus",
+      "category": "biomed",
+      "en": "Virus",
+      "zh": "病毒",
+      "tags": "pathogen infection epidemiology"
+    },
+    {
+      "name": "wearable",
+      "category": "biomed",
+      "en": "Wearable sensor",
+      "zh": "可穿戴传感",
+      "tags": "biosignal watch monitoring"
+    },
+    {
+      "name": "xray",
+      "category": "biomed",
+      "en": "Chest X-ray",
+      "zh": "胸部 X 光",
+      "tags": "radiograph thorax"
+    },
+    {
+      "name": "alert",
+      "category": "trust",
+      "en": "Risk",
+      "zh": "风险",
+      "tags": "warning failure safety"
+    },
+    {
+      "name": "chip",
+      "category": "trust",
+      "en": "AI chip",
+      "zh": "AI 芯片",
+      "tags": "compute hardware gpu"
+    },
+    {
+      "name": "database",
+      "category": "trust",
+      "en": "Dataset",
+      "zh": "数据集",
+      "tags": "data cohort storage"
+    },
+    {
+      "name": "federated",
+      "category": "trust",
+      "en": "Federated learning",
+      "zh": "联邦学习",
+      "tags": "multi-center privacy distributed"
+    },
+    {
+      "name": "fingerprint",
+      "category": "trust",
+      "en": "Privacy",
+      "zh": "隐私保护",
+      "tags": "identity biometric"
+    },
+    {
+      "name": "gauge",
+      "category": "trust",
+      "en": "Calibration",
+      "zh": "校准",
+      "tags": "confidence reliability metric"
+    },
+    {
+      "name": "lightbulb",
+      "category": "trust",
+      "en": "Interpretability",
+      "zh": "可解释性",
+      "tags": "insight explanation idea"
+    },
+    {
+      "name": "lock",
+      "category": "trust",
+      "en": "Security",
+      "zh": "安全",
+      "tags": "privacy encryption"
+    },
+    {
+      "name": "magnifier-check",
+      "category": "trust",
+      "en": "Verification",
+      "zh": "验证审计",
+      "tags": "audit evaluation test"
+    },
+    {
+      "name": "model-card",
+      "category": "trust",
+      "en": "Model card",
+      "zh": "模型卡片",
+      "tags": "documentation checklist transparency"
+    },
+    {
+      "name": "neural",
+      "category": "trust",
+      "en": "Neural network",
+      "zh": "神经网络",
+      "tags": "deep learning model"
+    },
+    {
+      "name": "saliency",
+      "category": "trust",
+      "en": "Explainability map",
+      "zh": "可解释热图",
+      "tags": "xai attribution attention grad-cam"
+    },
+    {
+      "name": "scale",
+      "category": "trust",
+      "en": "Fairness",
+      "zh": "公平性",
+      "tags": "bias equity balance"
+    },
+    {
+      "name": "shield",
+      "category": "trust",
+      "en": "Safety check",
+      "zh": "安全校验",
+      "tags": ""
+    },
+    {
+      "name": "shield-bolt",
+      "category": "trust",
+      "en": "Robustness",
+      "zh": "鲁棒性",
+      "tags": "adversarial attack defense"
+    },
+    {
+      "name": "shield-heart",
+      "category": "trust",
+      "en": "Trustworthy medical AI",
+      "zh": "医学可信 AI",
+      "tags": "safety reliability clinical"
+    },
+    {
+      "name": "uncertainty",
+      "category": "trust",
+      "en": "Uncertainty",
+      "zh": "不确定性",
+      "tags": "distribution probabilistic bayesian"
+    },
+    {
+      "name": "badge-check",
+      "category": "academic",
+      "en": "Award",
+      "zh": "奖项认证",
+      "tags": "certificate honor"
+    },
+    {
+      "name": "book",
+      "category": "academic",
+      "en": "Publications",
+      "zh": "论文",
+      "tags": ""
+    },
+    {
+      "name": "cap",
+      "category": "academic",
+      "en": "Graduation",
+      "zh": "学位",
+      "tags": ""
+    },
+    {
+      "name": "file",
+      "category": "academic",
+      "en": "Document / CV",
+      "zh": "文档 / 简历",
+      "tags": ""
+    },
+    {
+      "name": "news",
+      "category": "academic",
+      "en": "News",
+      "zh": "动态",
+      "tags": ""
+    },
+    {
+      "name": "open-book",
+      "category": "academic",
+      "en": "Scholar",
+      "zh": "学术主页",
+      "tags": ""
+    },
+    {
+      "name": "pen",
+      "category": "academic",
+      "en": "Writing",
+      "zh": "写作",
+      "tags": "paper draft edit"
+    },
+    {
+      "name": "presentation",
+      "category": "academic",
+      "en": "Talk",
+      "zh": "学术报告",
+      "tags": "slides seminar conference"
+    },
+    {
+      "name": "quote",
+      "category": "academic",
+      "en": "Citation",
+      "zh": "引用",
+      "tags": ""
+    },
+    {
+      "name": "arrow",
+      "category": "ui",
+      "en": "External link",
+      "zh": "外部链接",
+      "tags": ""
+    },
+    {
+      "name": "box",
+      "category": "ui",
+      "en": "Project",
+      "zh": "项目",
+      "tags": ""
+    },
+    {
+      "name": "branch",
+      "category": "ui",
+      "en": "Git / GitHub",
+      "zh": "版本库",
+      "tags": ""
+    },
+    {
+      "name": "building",
+      "category": "ui",
+      "en": "Office",
+      "zh": "办公室",
+      "tags": ""
+    },
+    {
+      "name": "calendar",
+      "category": "ui",
+      "en": "Calendar",
+      "zh": "日历",
+      "tags": ""
+    },
+    {
+      "name": "chart",
+      "category": "ui",
+      "en": "Statistics",
+      "zh": "统计",
+      "tags": ""
+    },
+    {
+      "name": "check",
+      "category": "ui",
+      "en": "Check",
+      "zh": "完成",
+      "tags": ""
+    },
+    {
+      "name": "clock",
+      "category": "ui",
+      "en": "Time",
+      "zh": "时间",
+      "tags": ""
+    },
+    {
+      "name": "code",
+      "category": "ui",
+      "en": "Code",
+      "zh": "代码",
+      "tags": ""
+    },
+    {
+      "name": "copy",
+      "category": "ui",
+      "en": "Copy",
+      "zh": "复制",
+      "tags": ""
+    },
+    {
+      "name": "download",
+      "category": "ui",
+      "en": "Download",
+      "zh": "下载",
+      "tags": ""
+    },
+    {
+      "name": "eye",
+      "category": "ui",
+      "en": "View",
+      "zh": "查看",
+      "tags": ""
+    },
+    {
+      "name": "folder",
+      "category": "ui",
+      "en": "Repository",
+      "zh": "仓库",
+      "tags": ""
+    },
+    {
+      "name": "graph",
+      "category": "ui",
+      "en": "Graph",
+      "zh": "图结构",
+      "tags": ""
+    },
+    {
+      "name": "grid",
+      "category": "ui",
+      "en": "Grid",
+      "zh": "网格",
+      "tags": ""
+    },
+    {
+      "name": "layers",
+      "category": "ui",
+      "en": "Layers",
+      "zh": "层级",
+      "tags": ""
+    },
+    {
+      "name": "link",
+      "category": "ui",
+      "en": "Link",
+      "zh": "链接",
+      "tags": ""
+    },
+    {
+      "name": "mail",
+      "category": "ui",
+      "en": "Mail",
+      "zh": "邮件",
+      "tags": ""
+    },
+    {
+      "name": "moon",
+      "category": "ui",
+      "en": "Night",
+      "zh": "夜间",
+      "tags": ""
+    },
+    {
+      "name": "pin",
+      "category": "ui",
+      "en": "Location",
+      "zh": "位置",
+      "tags": ""
+    },
+    {
+      "name": "pulse",
+      "category": "ui",
+      "en": "Activity",
+      "zh": "活跃度",
+      "tags": ""
+    },
+    {
+      "name": "send",
+      "category": "ui",
+      "en": "Contact",
+      "zh": "联系",
+      "tags": ""
+    },
+    {
+      "name": "sparkle",
+      "category": "ui",
+      "en": "Highlight",
+      "zh": "亮点",
+      "tags": ""
+    },
+    {
+      "name": "star",
+      "category": "ui",
+      "en": "Star",
+      "zh": "星标",
+      "tags": ""
+    },
+    {
+      "name": "sun",
+      "category": "ui",
+      "en": "Day",
+      "zh": "白天",
+      "tags": ""
+    },
+    {
+      "name": "target",
+      "category": "ui",
+      "en": "Focus",
+      "zh": "目标",
+      "tags": ""
+    },
+    {
+      "name": "terminal",
+      "category": "ui",
+      "en": "Terminal",
+      "zh": "终端",
+      "tags": ""
+    },
+    {
+      "name": "user",
+      "category": "ui",
+      "en": "User",
+      "zh": "用户",
+      "tags": ""
+    },
+    {
+      "name": "users",
+      "category": "ui",
+      "en": "People",
+      "zh": "人员",
+      "tags": ""
+    }
+  ]
+}
