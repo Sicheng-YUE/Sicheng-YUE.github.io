@@ -36,7 +36,6 @@ the copy-email button, which then falls back to `execCommand`.
 | `assets/avatars/` | Avatar options (SVG): `avatar-monogram` (in use), `avatar-labcoat`, `avatar-ecg`, `avatar-dna`, `avatar-shield` |
 | `tools/build_icons.py` | Optional maintenance tool: syncs used icons into index.html's sprite and regenerates icons.html |
 | `visits.json` | Visit total shown in the header; refreshed daily by the workflow below |
-| `.github/workflows/visits.yml` | Daily job: reads the GoatCounter total and commits it into `visits.json` |
 | `README.md`   | This file |
 
 ## What is real and what is still missing
@@ -78,23 +77,28 @@ Paste the result into `DATA` in `script.js` and update the "updated" date on the
 
 ## Visit counter
 
-The header shows a small eye + number. It works in two halves:
+The header shows a small eye + number, in two halves:
 
 1. **Counting** — `index.html` ends with a 1x1 `<img>` pointing at
-   `https://sicheng-yue-io.goatcounter.com/count`. Every page load records one pageview.
-   No cookies, no fingerprinting, no third-party script; the image can fail without
-   affecting the page.
-2. **Displaying** — the number itself comes from `visits.json`, a local file. A GitHub
-   Action (`.github/workflows/visits.yml`) runs daily at 07:00 Asia/Shanghai, reads the
-   total from the GoatCounter API and commits the new value. Visitors therefore never
-   talk to the API; the number is at most one day old.
+   `https://sicheng-yue-io.goatcounter.com/count`, so every page load records one
+   pageview. No cookies, no fingerprinting, no third-party script; if the image fails
+   the page is unaffected.
+2. **Displaying** — the number comes from `visits.json`, a local file. A daily job on
+   the home server reads the GoatCounter total and pushes a new `visits.json` only
+   when the number changed, so visitors never call the API. At most one day old.
 
-Setup (already done, keep for reference):
+Where it lives:
 
-- GoatCounter site: `sicheng-yue-io.goatcounter.com` (site id 153355)
-- API token with the "Read statistics" permission, stored as the repository secret
-  `GOATCOUNTER_TOKEN` (`gh secret set GOATCOUNTER_TOKEN -R Sicheng-YUE/Sicheng-YUE.github.io`)
-- Run the workflow by hand: `gh workflow run visits.yml -R Sicheng-YUE/Sicheng-YUE.github.io`
+- GoatCounter site: `sicheng-yue-io.goatcounter.com` (account: hanshangoogling@gmail.com)
+- Refresh job: on **MS** at `/home/user/Desktop/scripts/DSH/ghp-visits/` —
+  `refresh.sh` + `refresh.py` + a clone of this repo in `repo/` pushed over a
+  read-write deploy key; cron runs it at 15:10 server time (07:10 Beijing);
+  log in `refresh.log`.
+- Run it by hand: `ssh MS` then `/home/user/Desktop/scripts/DSH/ghp-visits/refresh.sh`
+  (`--force` rewrites `visits.json` even when the total is unchanged).
+
+Workflow files (`.github/workflows/`) cannot be pushed with the current GitHub token
+(no `workflow` scope), which is why the daily job runs on MS instead of GitHub Actions.
 
 ## Themes (day / night)
 
