@@ -1,8 +1,9 @@
 # YUE Sicheng — personal homepage
 
 A single-page academic homepage with a dark academic-green "glass" theme.
-Plain HTML, CSS and vanilla JS: no framework, no build step, and no runtime
-requests to third parties (no fonts, CDNs, analytics or GitHub API).
+Plain HTML, CSS and vanilla JS: no framework, no build step, no third-party
+scripts, no cookies and no GitHub API calls. The single third-party request is a
+1x1 image that counts a visit in GoatCounter (see "Visit counter" below).
 
 The layout follows the information structure of
 [jiancheng25.github.io](https://jiancheng25.github.io/): a sticky profile
@@ -34,6 +35,8 @@ the copy-email button, which then falls back to `execCommand`.
 | `assets/icons/` | Icon source files, one SVG per icon, plus `manifest.json` (names, categories, EN/中文 labels, tags) |
 | `assets/avatars/` | Avatar options (SVG): `avatar-monogram` (in use), `avatar-labcoat`, `avatar-ecg`, `avatar-dna`, `avatar-shield` |
 | `tools/build_icons.py` | Optional maintenance tool: syncs used icons into index.html's sprite and regenerates icons.html |
+| `visits.json` | Visit total shown in the header; refreshed daily by the workflow below |
+| `.github/workflows/visits.yml` | Daily job: reads the GoatCounter total and commits it into `visits.json` |
 | `README.md`   | This file |
 
 ## What is real and what is still missing
@@ -72,6 +75,26 @@ gh api graphql -f query='query{user(login:"Sicheng-YUE"){contributionsCollection
 ```
 
 Paste the result into `DATA` in `script.js` and update the "updated" date on the card.
+
+## Visit counter
+
+The header shows a small eye + number. It works in two halves:
+
+1. **Counting** — `index.html` ends with a 1x1 `<img>` pointing at
+   `https://sicheng-yue-io.goatcounter.com/count`. Every page load records one pageview.
+   No cookies, no fingerprinting, no third-party script; the image can fail without
+   affecting the page.
+2. **Displaying** — the number itself comes from `visits.json`, a local file. A GitHub
+   Action (`.github/workflows/visits.yml`) runs daily at 07:00 Asia/Shanghai, reads the
+   total from the GoatCounter API and commits the new value. Visitors therefore never
+   talk to the API; the number is at most one day old.
+
+Setup (already done, keep for reference):
+
+- GoatCounter site: `sicheng-yue-io.goatcounter.com` (site id 153355)
+- API token with the "Read statistics" permission, stored as the repository secret
+  `GOATCOUNTER_TOKEN` (`gh secret set GOATCOUNTER_TOKEN -R Sicheng-YUE/Sicheng-YUE.github.io`)
+- Run the workflow by hand: `gh workflow run visits.yml -R Sicheng-YUE/Sicheng-YUE.github.io`
 
 ## Themes (day / night)
 

@@ -302,6 +302,33 @@ img, svg { display: block; }
 }
 .nav-cta:hover { background: rgba(var(--ink-rgb), 0.2); color: var(--accent-strong); }
 
+/* Visit counter: a small pill at the right end of the nav. The number comes from
+   visits.json, refreshed once a day by .github/workflows/visits.yml. */
+.visits {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-left: 12px;
+  padding: 7px 12px;
+  border-radius: 999px;
+  border: 1px solid var(--line-2);
+  color: var(--text-2);
+  font-size: 13px;
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+.visits .icon { width: 15px; height: 15px; }
+.visits[hidden] { display: none; }
+
+/* The 1x1 GoatCounter beacon: invisible, no layout impact, ignored by screen readers. */
+.visit-beacon {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
 /* ---------- 5. Page layout ---------- */
 .layout {
   max-width: 1320px;
@@ -1169,6 +1196,7 @@ html.js .reveal:not(.in) { opacity: 0; transform: translateY(16px); }
   :root { --gutter: 18px; }
   .nav-links { display: none; }
   .nav-cta { margin-left: auto; }
+  .visits { margin-left: auto; }
   .sidebar { grid-template-columns: minmax(0, 1fr); }
   .sidebar > .profile { grid-row: auto; }
   .bento > * { grid-column: 1 / -1 !important; }

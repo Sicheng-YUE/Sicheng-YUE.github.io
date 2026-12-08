@@ -333,6 +333,21 @@
     return { render: render };
   })();
 
+  /* ---------- Visit counter (static number, refreshed daily) ---------- */
+  (function () {
+    var box = doc.getElementById("visits");
+    var out = doc.getElementById("visit-count");
+    if (!box || !out || !window.fetch) return;
+    fetch("visits.json", { cache: "no-store" })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (d) {
+        if (!d || typeof d.total !== "number") return;
+        out.textContent = d.total.toLocaleString(lang === "zh" ? "zh-CN" : "en-US");
+        box.hidden = false;
+      })
+      .catch(function () { /* offline or missing file: keep the pill hidden */ });
+  })();
+
   /* ---------- Initial paint ---------- */
   applyLang(lang);           // also renders the heatmap and syncs the theme button
   root.classList.remove("i18n-pending");

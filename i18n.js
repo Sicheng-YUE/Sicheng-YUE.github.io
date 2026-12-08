@@ -54,6 +54,7 @@ window.I18N = {
     "a11y.sections": "页面导航",
     "a11y.profile": "个人信息",
     "a11y.lang": "语言",
+    "visits.title": "访问量",
 
     /* profile */
     "profile.affil": "南方科技大学（SUSTech）",
@@ -145,7 +146,7 @@ window.I18N = {
     "projects.title": "项目",
     "projects.all": "全部仓库",
     "proj.t1": "个人学术主页",
-    "proj.p1": "中英双语静态站点：无构建步骤、无追踪、无外部请求，背景是可切换的 canvas 效果。",
+    "proj.p1": "中英双语静态站点：无构建步骤、无 cookie、无第三方脚本，背景是可切换的 canvas 效果。",
     "proj.code": "代码",
 
     /* cta + footer */
@@ -154,6 +155,6 @@ window.I18N = {
     "cta.scholar": "谷歌学术",
     "cta.email": "发邮件",
     "footer.name": "YUE Sicheng · 南方科技大学",
-    "footer.note": "纯静态站点 · 无追踪 · 无外部请求"
+    "footer.note": "纯静态站点 · 无 cookie · 无第三方脚本"
   }
 };
